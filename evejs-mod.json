@@ -1,0 +1,39 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "category": "玩法",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "取消同类型装备的堆叠惩罚：同时装备多个相同属性来源的装备时，属性不再按 100%/87%/57%/28% 衰减，全部 100% 生效。仅服务端层面实现，客户端不做改动，因此模拟装配面板会存在与实际属性不一致的情况，并且仍会有收益衰减警告。",
+  "displayName": "Equipnotdecay",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-equipnotdecay/releases/download/v1.0.2/evejs-equipnotdecay-1.0.2.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261126.x"
+  ],
+  "featured": false,
+  "highlights": [],
+  "history": [],
+  "id": "evejs-equipnotdecay",
+  "publishedAt": "2026-12-02",
+  "readme": [
+    "取消 EVE 的「同类型装备堆叠惩罚」——同时装备多个相同属性来源的装备时，属性不再衰减。"
+  ],
+  "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-equipnotdecay",
+  "requiresRestart": true,
+  "sha256": "75895bcd0d211dd5dc337ef94c17289de1d0f60d1ba706613d7cc896e9916919",
+  "sizeBytes": 22911,
+  "tags": [
+    "装备"
+  ],
+  "version": "1.0.2"
+}
